@@ -6,7 +6,7 @@
   <a href="#快速开始"><img alt="桌面部署支持 Windows x64" src="https://img.shields.io/badge/Windows-x64-2868cf"></a>
   <a href="#模型与隐私"><img alt="使用自己的 API Key" src="https://img.shields.io/badge/API-自带密钥-107764"></a>
   <a href="#随仓资料库"><img alt="数据库 PostgreSQL 16" src="https://img.shields.io/badge/PostgreSQL-16-315574"></a>
-  <a href="LICENSE"><img alt="自有代码 MIT" src="https://img.shields.io/badge/代码许可-MIT-836320"></a>
+  <a href="LICENSE"><img alt="自有代码 MITNC-1.0" src="https://img.shields.io/badge/代码许可-MITNC--1.0-836320"></a>
 </p>
 <p align="center"><a href="https://github.com/Brandon030722/ark-archive/releases/download/v0.23.0-beta.3/Ark-Archive-Windows-x64.zip"><strong>Windows x64 下载</strong></a> · <a href="https://github.com/Brandon030722/ark-archive/releases/download/v0.23.0-beta.3/Ark-Archive-macOS.zip"><strong>macOS 下载</strong></a> · <a href="#快速开始">快速开始</a> · <a href="#能用来做什么">功能预览</a> · <a href="#随仓资料库">资料来源</a> · <a href="https://github.com/Brandon030722/ark-archive/issues">反馈问题</a></p>
 
@@ -59,4 +59,4 @@
 
 后端采用 Python、FastAPI、LangGraph 和 PostgreSQL，前端使用原生 JavaScript。公开回归使用独立测试数据库和模拟服务商，运行方式见[运行手册](docs/运行手册.md#开发回归)。反馈问题时请附系统版本、复现步骤和已脱敏的错误信息。
 
-自有代码采用 [MIT](LICENSE) 许可。第三方游戏资料、Wiki 内容及模型目录各自适用其来源条款。
+自有代码采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)，第 2 条列明了 Anthropic 等不获授权的对象。第三方游戏资料、Wiki 内容及模型目录各自适用其来源条款。

@@ -3,6 +3,8 @@ name = "arknights-agent"
 version = "0.23.0"
 description = "Versioned and evidence-backed Arknights knowledge foundation"
 requires-python = ">=3.11"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 dependencies = [
   "alembic>=1.13,<2",
   "cryptography>=46,<49",
